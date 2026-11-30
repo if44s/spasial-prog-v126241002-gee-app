@@ -1,9 +1,8 @@
 # Forest Aboveground Biomass Density (AGBD) – East Java 2020
 
-**Nama:** [Nama Lengkap]  
-**NIM:** [NIM]  
+**Nama:** Nur Faatihah Ashar
+**NIM:** V126241002 
 **Mata Kuliah:** Pemrograman Spasial  
-**Tahun:** 2026
 
 ---
 
@@ -147,9 +146,6 @@ Komponen antarmuka yang telah diterapkan meliputi:
 
 ![Hasil Interaksi Pixel Inspector](gambar/03_contoh_hasil_interaksi.png)
 
-### 8.4 Legenda
-
-![Legenda AGBD dan GEDI](gambar/04_legenda.png)
 
 ## 9. Cara Kerja Aplikasi
 
